@@ -9,7 +9,9 @@ STEP 1 PACKAGES
 Required Packages:
 Dependencies are installed during respin installation.
 Download respin or use git to clone the latest respin.
+
 Sourceforge: https://sourceforge.net/projects/respin/files/
+
 Gitlab: https://gitlab.com/remastersys/LinuxRespin
 
 Note: mkisofs deprecated – uses genisoimage instead
